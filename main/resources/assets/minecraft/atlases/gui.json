@@ -1,0 +1,19 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:unstitch",
+      "resource": "asia:client/logo",
+      "divisor_x": 512,
+      "divisor_y": 512,
+      "regions": [
+        {
+          "sprite": "asia:nametag_logo",
+          "x": 68,
+          "y": 77,
+          "width": 376,
+          "height": 339
+        }
+      ]
+    }
+  ]
+}

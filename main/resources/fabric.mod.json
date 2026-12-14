@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "asia",
+  "version": "${version}",
+  "name": "Asia Client",
+  "description": "A client interface and HUD framework for Minecraft.",
+  "icon": "assets/asia/textures/client/logo.png",
+  "authors": [
+    "Asia"
+  ],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "mixins": [
+    "asia.mixins.json"
+  ],
+  "entrypoints": {
+    "client": [
+      "dev.asia.client.AsiaClient"
+    ],
+    "modmenu": [
+      "dev.asia.client.ui.AsiaModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "sodium": ">=0.8.7",
+    "coolite": "=1.1-release+1.21.11"
+  },
+  "suggests": {
+    "ferritecore": "*",
+    "iris": "*",
+    "entityculling": "*",
+    "carpet": "*",
+    "modmenu": "*"
+  },
+  "jars": [
+    {
+      "file": "META-INF/jars/sodium-fabric-0.8.7+mc1.21.11.jar"
+    },
+    {
+      "file": "META-INF/jars/nvgrenderer.jar"
+    },
+    {
+      "file": "META-INF/jars/coolite-1.1.jar"
+    },
+    {
+      "file": "META-INF/jars/sodium-extra-fabric-0.8.3+mc1.21.11.jar"
+    },
+    {
+      "file": "META-INF/jars/ferritecore-8.2.0-fabric.jar"
+    },
+    {
+      "file": "META-INF/jars/entityculling-fabric-1.11.3-mc1.21.11.jar"
+    },
+    {
+      "file": "META-INF/jars/iris-fabric-1.10.8+mc1.21.11.jar"
+    },
+    {
+      "file": "META-INF/jars/asid-music-1.7.6-asid.jar"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+BetterMyau 1.8.0 Sidebar glass renderer
+The GLSL 3.30 adaptation uses the GLSL shaders and rendering parameters from
+BetterMyau's GlassShaders, GlassBlur, Draw, GlassTheme, and GuiPalette.
+The animated HUD palette follows BetterMyau's HUD color modes.
+Adapted to ASID's Fabric framebuffer and NanoVG renderer on 2026-11-20.
+The original BetterMyau source supplied with this project includes GPLv3.
+The included LICENSE applies to the adapted BetterMyau portions.
